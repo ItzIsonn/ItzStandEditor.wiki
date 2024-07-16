@@ -1,0 +1,2 @@
+- [Функции](https://github.com/ItzIsonn/ItzStandEditor/wiki/Функции)
+- [Плейсхолдеры](https://github.com/ItzIsonn/ItzStandEditor/wiki/Плейсхолдеры)
